@@ -28,7 +28,7 @@ jobs:
       API_KEY: ci-test-key
       LLM_PROVIDER: mock
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v5
         with:
